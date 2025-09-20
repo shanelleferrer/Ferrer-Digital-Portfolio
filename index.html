@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shanelle C. Ferrer - Digital Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span>Digital Portfolio</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#hobbies" class="nav-link">Hobbies</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                <li class="nav-item">
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon" id="themeIcon"></i>
+                    </button>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Header Section -->
+        <header class="profile-header" id="home">
+            <div class="greeting" id="dynamicGreeting">Good Day! 🌟</div>
+            <div class="profile-section">
+                <div class="profile-image">
+                    <img src="Shanelle.jpeg" alt="Shanelle" id="profilePic">
+                    <div class="dancing-ponyo" id="dancingPonyo">
+                        <div class="ponyo-placeholder">
+                            <img src="dancing-ponyo.gif" alt="Ponyo">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <h1 class="name">Shanelle C. Ferrer</h1>
+            <p class="title">3rd Year BSIT at Gordon College</p>
+            <div class="header-buttons">
+                <button class="welcome-btn" onclick="showWelcome()">
+                    <i class="fas fa-hand-wave"></i> Say Hello!
+                </button>
+                <button class="rain-btn" onclick="makeItRain()">
+                    <i class="fas fa-fish"></i> Make it rain
+                </button>
+            </div>
+        </header>
+
+        <!-- About Section -->
+        <section class="bio-section" id="about">
+            <h2>About Me</h2>
+            <p class="bio-text" id="bioText">
+                I'm a BS Information Technology student at Gordon College, College of Computer Studies.
+                I have experience using React and Node.js, and I'm always looking for ways to improve my skills in web and software development.
+                Outside of school, I enjoy exploring new technologies and finding how they can be used in real projects.
+            </p>
+            <button class="color-change-btn" onclick="changeBioColor()">
+                <i class="fas fa-palette"></i> Change Bio Color
+            </button>
+        </section>
+
+        <!-- Hobbies Section -->
+        <section class="hobbies-section" id="hobbies">
+            <h2>Hobbies & Interests</h2>
+            <div class="hobbies-grid">
+                <div class="hobby-item">
+                    <i class="fas fa-film"></i>
+                    <div class="hobby-content">
+                        <h3>Watching Movies</h3>
+                        <p>I love watching movies across different genres during my free time.</p>
+                    </div>
+                </div>
+                <div class="hobby-item">
+                    <i class="fas fa-cut"></i>
+                    <div class="hobby-content">
+                        <h3>Video Editing</h3>
+                        <p>I enjoy creating and editing videos, bringing stories to life through creative editing techniques.</p>
+                    </div>
+                </div>
+                <div class="hobby-item">
+                    <i class="fas fa-palette"></i>
+                    <div class="hobby-content">
+                        <h3>Makeup</h3>
+                        <p>I love experimenting with makeup looks and exploring different beauty techniques.</p>
+                    </div>
+                </div>
+                <div class="hobby-item">
+                    <i class="fas fa-music"></i>
+                    <div class="hobby-content">
+                        <h3>Listening to Music</h3>
+                        <p>I enjoy exploring different music genres and discovering new artists that inspire me.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section" id="skills">
+            <h2>Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <i class="fas fa-paint-brush"></i>
+                    <span>Designing</span>
+                </div>
+                <div class="skill-item">
+                    <i class="fas fa-video"></i>
+                    <span>Video Editing</span>
+                </div>
+                <div class="skill-item">
+                    <i class="fas fa-code"></i>
+                    <span>Web Development</span>
+                </div>
+                <div class="skill-item">
+                    <i class="fas fa-file-powerpoint"></i>
+                    <span>PowerPoint</span>
+                </div>  
+            </div>
+        </section>
+
+        <!-- Social Media Section -->
+        <section class="social-section">
+            <h2>Connect With Me</h2>
+            <div class="social-cards">
+                <a href="https://github.com/202310345maverick" target="_blank" class="social-card github">
+                    <div class="card-icon">
+                        <i class="fab fa-github"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>GitHub</h3>
+                        <p>Check out my projects</p>
+                    </div>
+                </a>
+                <a href="https://www.linkedin.com/in/maverick-lance-coronel-209011381/" target="_blank" class="social-card linkedin">
+                    <div class="card-icon">
+                        <i class="fab fa-linkedin"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>LinkedIn</h3>
+                        <p>Let's connect professionally</p>
+                    </div>
+                </a>
+                <a href="https://web.facebook.com/mavericklance.coronel.9" target="_blank" class="social-card facebook">
+                    <div class="card-icon">
+                        <i class="fab fa-facebook"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Facebook</h3>
+                        <p>Stay updated with me</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section class="contact-section" id="contact">
+            <h2>Get In Touch</h2>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                    <span class="error-message" id="nameError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="error-message" id="emailError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                    <span class="error-message" id="messageError"></span>
+                </div>
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Send Message
+                </button>
+            </form>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
